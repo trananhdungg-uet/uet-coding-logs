@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-1lawy309\main.py", line 6, in <module>
+    print(f"A{c:.2f,d:.2f} nam tren duong tron")
+             ^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f,d:.2f' for object of type 'float'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-efsgeeh6\main.py", line 6, in <module>
+    print(f"A{c:.2f,d:.2f} nam tren duong tron")
+             ^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f,d:.2f' for object of type 'float'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-5afvf55b\main.py", line 6, in <module>
+    print(f"A{c:.2f,d:.2f} nam tren duong tron")
+             ^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f,d:.2f' for object of type 'float'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-bgstyg24\main.py", line 6, in <module>
+    print(f"A{c:.2f,d:.2f} nam tren duong tron")
+             ^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f,d:.2f' for object of type 'float'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-pqj8dp0u\main.py", line 6, in <module>
+    print(f"A{c:.2f,d:.2f} nam tren duong tron")
+             ^^^^^^^^^^^^^
+ValueError: Invalid format specifier '.2f,d:.2f' for object of type 'float'

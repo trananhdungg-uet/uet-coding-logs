@@ -1,0 +1,5 @@
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-_meq_emg\main.py", line 3, in <module>
+    r = float(input())
+ValueError: could not convert string to float: '-3.5 -4.5'

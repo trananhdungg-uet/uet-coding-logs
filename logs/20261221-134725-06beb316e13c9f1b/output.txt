@@ -1,0 +1,200 @@
+=== #1 ===
+A(3.00, 4.00) nam tren duong tron
+=== #2 ===
+A(0.00, 5.00) nam tren duong tron
+=== #3 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #4 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #5 ===
+A4.50, 1.00 nam trong duong tron
+=== #6 ===
+A(4.75, 2.50) nam tren duong tron
+=== #7 ===
+A(0.60, 0.80) nam tren duong tron
+=== #8 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #9 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #10 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #11 ===
+A(3.00, 4.00) nam tren duong tron
+=== #12 ===
+A(0.00, 5.00) nam tren duong tron
+=== #13 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #14 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #15 ===
+A4.50, 1.00 nam trong duong tron
+=== #16 ===
+A(4.75, 2.50) nam tren duong tron
+=== #17 ===
+A(0.60, 0.80) nam tren duong tron
+=== #18 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #19 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #20 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #21 ===
+A(3.00, 4.00) nam tren duong tron
+=== #22 ===
+A(0.00, 5.00) nam tren duong tron
+=== #23 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #24 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #25 ===
+A4.50, 1.00 nam trong duong tron
+=== #26 ===
+A(4.75, 2.50) nam tren duong tron
+=== #27 ===
+A(0.60, 0.80) nam tren duong tron
+=== #28 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #29 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #30 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #31 ===
+A(3.00, 4.00) nam tren duong tron
+=== #32 ===
+A(0.00, 5.00) nam tren duong tron
+=== #33 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #34 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #35 ===
+A4.50, 1.00 nam trong duong tron
+=== #36 ===
+A(4.75, 2.50) nam tren duong tron
+=== #37 ===
+A(0.60, 0.80) nam tren duong tron
+=== #38 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #39 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #40 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #41 ===
+A(3.00, 4.00) nam tren duong tron
+=== #42 ===
+A(0.00, 5.00) nam tren duong tron
+=== #43 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #44 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #45 ===
+A4.50, 1.00 nam trong duong tron
+=== #46 ===
+A(4.75, 2.50) nam tren duong tron
+=== #47 ===
+A(0.60, 0.80) nam tren duong tron
+=== #48 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #49 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #50 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #51 ===
+A(3.00, 4.00) nam tren duong tron
+=== #52 ===
+A(0.00, 5.00) nam tren duong tron
+=== #53 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #54 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #55 ===
+A4.50, 1.00 nam trong duong tron
+=== #56 ===
+A(4.75, 2.50) nam tren duong tron
+=== #57 ===
+A(0.60, 0.80) nam tren duong tron
+=== #58 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #59 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #60 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #61 ===
+A(3.00, 4.00) nam tren duong tron
+=== #62 ===
+A(0.00, 5.00) nam tren duong tron
+=== #63 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #64 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #65 ===
+A4.50, 1.00 nam trong duong tron
+=== #66 ===
+A(4.75, 2.50) nam tren duong tron
+=== #67 ===
+A(0.60, 0.80) nam tren duong tron
+=== #68 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #69 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #70 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #71 ===
+A(3.00, 4.00) nam tren duong tron
+=== #72 ===
+A(0.00, 5.00) nam tren duong tron
+=== #73 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #74 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #75 ===
+A4.50, 1.00 nam trong duong tron
+=== #76 ===
+A(4.75, 2.50) nam tren duong tron
+=== #77 ===
+A(0.60, 0.80) nam tren duong tron
+=== #78 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #79 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #80 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #81 ===
+A(3.00, 4.00) nam tren duong tron
+=== #82 ===
+A(0.00, 5.00) nam tren duong tron
+=== #83 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #84 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #85 ===
+A4.50, 1.00 nam trong duong tron
+=== #86 ===
+A(4.75, 2.50) nam tren duong tron
+=== #87 ===
+A(0.60, 0.80) nam tren duong tron
+=== #88 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #89 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #90 ===
+A(-1.00, 2.50) nam ngoai duong tron
+=== #91 ===
+A(3.00, 4.00) nam tren duong tron
+=== #92 ===
+A(0.00, 5.00) nam tren duong tron
+=== #93 ===
+A(5.00, 5.00) nam ngoai duong tron
+=== #94 ===
+A(2.10, 2.10) nam ngoai duong tron
+=== #95 ===
+A4.50, 1.00 nam trong duong tron
+=== #96 ===
+A(4.75, 2.50) nam tren duong tron
+=== #97 ===
+A(0.60, 0.80) nam tren duong tron
+=== #98 ===
+A(-3.50, -4.50) nam tren duong tron
+=== #99 ===
+A(2026.00, 2027.00) nam ngoai duong tron
+=== #100 ===
+A(-1.00, 2.50) nam ngoai duong tron

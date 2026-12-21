@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-84auxnpv\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-3dhr9ll2\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-674e7o10\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-ee5xl9xm\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-si37kh8v\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-r814omw0\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-2_2_s_0z\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-xuf7sjiu\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-2_ywppoa\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-nv1924x1\main.py", line 7, in <module>
+    d = sorted(d, key = values)
+                        ^^^^^^
+NameError: name 'values' is not defined

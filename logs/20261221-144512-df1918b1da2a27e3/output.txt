@@ -1,0 +1,20 @@
+=== #1 ===
+['dog']
+=== #2 ===
+['i', 'love', 'python']
+=== #3 ===
+['cat', 'dog']
+=== #4 ===
+['bear', 'cat', 'dog']
+=== #5 ===
+['ant', 'bear', 'bee', 'cat', 'dog', 'fox']
+=== #6 ===
+['abs', 'add', 'air', 'algo', 'all', 'and', 'ant', 'any', 'array', 'bad', 'bag', 'bat', 'bee', 'big', 'bit', 'box', 'bus', 'car', 'cat', 'code', 'cup', 'data', 'dict', 'div', 'dog', 'edge', 'end', 'few', 'fox', 'graph', 'hash', 'hat', 'heap', 'ice', 'int', 'key', 'len', 'list', 'loop', 'low', 'map', 'max', 'mid', 'min', 'mod', 'mul', 'new', 'node', 'non', 'not', 'old', 'one', 'owl', 'pen', 'pow', 'queue', 'red', 'run', 'sea', 'set', 'six', 'sky', 'sort', 'stack', 'str', 'sub', 'sum', 'sun', 'ten', 'top', 'tree', 'two', 'val', 'win', 'xor', 'yes', 'zoo']
+=== #7 ===
+['a', 'aa', 'aaa', 'aaaa', 'aaaaa', 'aab', 'aaba', 'ab', 'aba', 'abab', 'az', 'aza', 'azaz', 'b', 'ba', 'baa', 'baaa', 'c', 'cc', 'ccc', 'cccc', 'z', 'za', 'zaz', 'zaza', 'zz', 'zzz', 'zzzz']
+=== #8 ===
+['alpha', 'bad', 'big', 'bravo', 'charlie', 'cold', 'delta', 'down', 'east', 'echo', 'false', 'fast', 'foxtrot', 'golf', 'good', 'high', 'hot', 'hotel', 'india', 'juliett', 'kilo', 'left', 'lima', 'low', 'mike', 'new', 'no', 'north', 'november', 'old', 'oscar', 'papa', 'quebec', 'right', 'romeo', 'sierra', 'slow', 'small', 'south', 'tango', 'true', 'uniform', 'up', 'victor', 'west', 'whiskey', 'xray', 'yankee', 'yes', 'zulu']
+=== #9 ===
+['apple', 'apricot', 'banana', 'blackberry', 'blueberry', 'cantaloupe', 'cherry', 'coconut', 'cranberry', 'date', 'dragonfruit', 'durian', 'elderberry', 'fig', 'grape', 'guava', 'honeydew', 'jackfruit', 'kiwi', 'kumquat', 'lemon', 'lime', 'lychee', 'mango', 'mulberry', 'nectarine', 'olive', 'orange', 'papaya', 'peach', 'pear', 'persimmon', 'pineapple', 'plum', 'pomegranate', 'pomelo', 'quince', 'raspberry', 'starfruit', 'strawberry', 'tangerine', 'watermelon', 'zebra']
+=== #10 ===
+['a', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaab', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaac', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaad', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaae', 'b', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbba', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbc', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbd', 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbe', 'c', 'ccccccccccccccccccccccccccccba', 'ccccccccccccccccccccccccccccbb', 'ccccccccccccccccccccccccccccbc', 'cccccccccccccccccccccccccccccd', 'ccccccccccccccccccccccccccccce', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']

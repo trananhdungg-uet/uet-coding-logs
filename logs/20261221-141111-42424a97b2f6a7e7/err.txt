@@ -1,0 +1,56 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-d6sl8puf\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-uzgdaf2q\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-ihsetof5\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-c8jyb3gq\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #5 ===
+Process killed due to timeout
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-qgf4_41v\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-yyktclkr\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-mrjymnav\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-wqa8etvs\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-xu7jo6t0\main.py", line 11, in <module>
+    if k ==2 or k>n or K<0:
+                       ^
+NameError: name 'K' is not defined. Did you mean: 'k'?

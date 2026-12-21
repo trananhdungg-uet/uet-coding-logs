@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-7gnrfwaf\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-b0tnj32u\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-xt6h485y\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-m3btwle6\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-dkc1nrkk\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-91mn3ehf\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-aza4kb_a\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-vyd8wsw_\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-8zz3nokv\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-xx9dcfnu\main.py", line 7, in <module>
+    for i in list(d.keys):
+             ~~~~^^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable

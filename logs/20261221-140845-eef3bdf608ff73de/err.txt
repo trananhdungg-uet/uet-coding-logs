@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-f1i0usvr\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-qzhsvv6n\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-2ee8fzik\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-q11xux29\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-w6hbaq_k\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-c3_psemn\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-qave9syz\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-4xiz7up6\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-xkw_m9h4\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-7rmueson\main.py", line 4
+    y = (n-2x)/k
+           ^
+SyntaxError: invalid decimal literal

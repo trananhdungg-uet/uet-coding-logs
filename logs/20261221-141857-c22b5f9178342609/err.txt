@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-tzh1ywcq\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-lnn3fl5f\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-z0hvzzcs\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-wp23fe_s\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-x5t49z_a\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-j_if2skb\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-fi40xizv\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-7hvplxfi\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-bxwby0nj\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\TRANAN~1\AppData\Local\Temp\py-run-kiqwjji_\main.py", line 1, in <module>
+    hi
+NameError: name 'hi' is not defined
